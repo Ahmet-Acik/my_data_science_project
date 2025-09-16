@@ -1,0 +1,7 @@
+{
+    "python.pythonPath": "/Users/drahmetacik/Projects/python-sql-data-science/.venv/bin/python",
+    "python.formatting.provider": "black",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "jupyter.jupyterServerType": "local"
+}
